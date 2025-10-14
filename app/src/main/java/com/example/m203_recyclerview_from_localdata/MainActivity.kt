@@ -36,9 +36,7 @@ class MainActivity : AppCompatActivity() {
             Car(3, "BMW 320i", 35000.0, "https://i.ytimg.com/vi/yjF4Rse01uY/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLBLw_MNcgNlenKFJQN62Ca_BodpvQ")
         )
 
-        val adapter = CarAdapter(cars) { car ->
-            Toast.makeText(this, "Cliqué sur : ${car.name}", Toast.LENGTH_SHORT).show()
-        }
+        val adapter = CarAdapter(cars)
 
         recyclerView.adapter = adapter
 

@@ -10,7 +10,7 @@ import com.bumptech.glide.Glide
 
 class CarAdapter(
     private val cars: List<Car>,
-    private val listener: (Car) -> Unit
+
 ) : RecyclerView.Adapter<CarAdapter.CarViewHolder>() {
 
     inner class CarViewHolder(itemView: View) : RecyclerView.ViewHolder(itemView) {
@@ -18,14 +18,7 @@ class CarAdapter(
         val tvName: TextView = itemView.findViewById(R.id.tvName)
         val tvPrice: TextView = itemView.findViewById(R.id.tvPrice)
 
-        init {
-            itemView.setOnClickListener {
-                val position = adapterPosition
-                if (position != RecyclerView.NO_POSITION) {
-                    listener(cars[position])
-                }
-            }
-        }
+
     }
 
     override fun onCreateViewHolder(parent: ViewGroup, viewType: Int) =
